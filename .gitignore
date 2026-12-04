@@ -24,3 +24,6 @@ Thumbs.db
 !**/.env.example
 
 
+
+# Exclude server environment example
+server/.env.example
